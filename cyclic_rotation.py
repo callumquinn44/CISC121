@@ -22,14 +22,14 @@ def solution(A, K):
     return A
 
   for i in range(rotations):
-    # Save the last value in the array
+    # Save the last element in the array
     last = A[n - 1]
 
-    # Shift every value one place to the right starting from the end
+    # Shift every element one place to the right starting from the end
     for i in range(n - 1, 0, -1):
       A[i] = A[i - 1]
 
-    # Put the saved last value at the front
+    # Put the saved last element at the front
     A[0] = last
 
   return A
