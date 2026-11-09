@@ -15,13 +15,13 @@ def solution(A, K):
     return A
 
   # Find the remainder of n since rotating n times returns the same array
-  k = K % n
+  rotations = K % n
 
   # Check if the array is being rotated n times or a multiple of n
-  if k == 0:
+  if rotations == 0:
     return A
 
-  for i in range(k):
+  for i in range(rotations):
     # Save the last value in the array
     last = A[n - 1]
 
